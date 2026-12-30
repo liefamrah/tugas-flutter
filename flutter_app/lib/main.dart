@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
-import 'screens/post_list_screen.dart';
+
+import 'screens/lyric_list_screen.dart';
 import 'services/api_service.dart';
 
 void main() {
@@ -14,7 +15,7 @@ class RestfulApiLabApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'RESTful API Lab',
+      title: 'Lirik Lagu API',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
         colorScheme: ColorScheme.fromSeed(
@@ -30,7 +31,7 @@ class RestfulApiLabApp extends StatelessWidget {
         ),
         useMaterial3: true,
       ),
-      home: PostListScreen(apiService: apiService),
+      home: LyricListScreen(apiService: apiService),
     );
   }
 }
